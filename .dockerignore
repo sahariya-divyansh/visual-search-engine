@@ -1,0 +1,6 @@
+data/
+weights/
+features/
+.git/
+**/__pycache__
+*.egg-info

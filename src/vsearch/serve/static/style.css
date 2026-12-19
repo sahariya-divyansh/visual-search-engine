@@ -1,0 +1,48 @@
+:root {
+  --bg: #f6f6f4;
+  --panel: #ffffff;
+  --ink: #1d1d1f;
+  --muted: #6e6e73;
+  --line: #e3e3e0;
+  --accent: #1f6feb;
+  --match: #1a7f37;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header {
+  display: flex; align-items: baseline; gap: 16px;
+  padding: 14px 24px; border-bottom: 1px solid var(--line); background: var(--panel);
+}
+h1 { font-size: 18px; margin: 0; font-weight: 600; }
+.muted { color: var(--muted); font-size: 13px; }
+main { display: grid; grid-template-columns: minmax(320px, 440px) 1fr; gap: 24px; padding: 24px; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+#drop {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  height: 220px; border: 2px dashed var(--line); border-radius: 8px; cursor: pointer; color: var(--muted);
+}
+#drop.over { border-color: var(--accent); color: var(--accent); }
+#drop.compact { height: 44px; font-size: 14px; }
+#stage { margin-top: 12px; }
+canvas { width: 100%; border-radius: 6px; cursor: crosshair; display: block; }
+.hint { margin: 6px 0 0; font-size: 12px; color: var(--muted); }
+#controls { margin-top: 12px; display: grid; gap: 8px; font-size: 14px; }
+.row { display: flex; gap: 8px; margin-top: 4px; }
+button {
+  font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 6px; cursor: pointer;
+  border: 1px solid var(--accent); background: var(--accent); color: white;
+}
+button.secondary { background: white; color: var(--accent); }
+button:disabled { opacity: 0.5; cursor: default; }
+#results { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; align-content: start; }
+#results .empty { grid-column: 1 / -1; }
+.card { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: white; }
+.card img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: #eee; }
+.card .meta { padding: 6px 8px; font-size: 12px; line-height: 1.4; }
+.card .name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card.match { border-color: var(--match); box-shadow: 0 0 0 1px var(--match); }
+.badge { display: inline-block; font-size: 11px; color: white; background: var(--match); border-radius: 4px; padding: 0 5px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }

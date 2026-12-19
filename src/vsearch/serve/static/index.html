@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual search</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Visual search</h1>
+    <span id="status" class="muted"></span>
+  </header>
+
+  <main>
+    <section id="query">
+      <label id="drop" for="file">
+        <input id="file" type="file" accept="image/*" hidden>
+        <span>Drop a photo here, or click to choose one</span>
+      </label>
+      <div id="stage" hidden>
+        <canvas id="canvas"></canvas>
+        <p class="hint">Click a detected object, or drag to draw your own box.</p>
+      </div>
+      <div id="controls" hidden>
+        <label><input id="verify" type="checkbox"> Find exact matches (local features + RANSAC)</label>
+        <label><input id="expand" type="checkbox"> Query expansion</label>
+        <div class="row">
+          <button id="search-btn">Search selection</button>
+          <button id="whole-btn" class="secondary">Search whole image</button>
+        </div>
+      </div>
+      <p id="timing" class="muted"></p>
+    </section>
+
+    <section id="results">
+      <p class="muted empty">Results appear here.</p>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
