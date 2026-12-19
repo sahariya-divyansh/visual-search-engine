@@ -1,0 +1,115 @@
+{
+  "embedding": "scda_ms + supervised whitening (512-d)",
+  "n": 20497,
+  "dim": 512,
+  "configs": [
+    {
+      "index": "IVF-Flat",
+      "params": "nlist=572, nprobe=1",
+      "bytes_per_vector": 2113.15255891106,
+      "recall@1": 0.724,
+      "recall@10": 0.709,
+      "ms_per_query": 0.07511470999997982,
+      "build_s": 17.667610619000243
+    },
+    {
+      "index": "IVF-Flat",
+      "params": "nlist=572, nprobe=4",
+      "bytes_per_vector": 2113.15255891106,
+      "recall@1": 0.934,
+      "recall@10": 0.9307000000000001,
+      "ms_per_query": 0.13936864900006185,
+      "build_s": 17.667610619000243
+    },
+    {
+      "index": "IVF-Flat",
+      "params": "nlist=572, nprobe=16",
+      "bytes_per_vector": 2113.15255891106,
+      "recall@1": 0.989,
+      "recall@10": 0.9884000000000001,
+      "ms_per_query": 0.31569115399997827,
+      "build_s": 17.667610619000243
+    },
+    {
+      "index": "IVF-Flat",
+      "params": "nlist=572, nprobe=64",
+      "bytes_per_vector": 2113.15255891106,
+      "recall@1": 1.0,
+      "recall@10": 0.9993,
+      "ms_per_query": 0.8922654180000791,
+      "build_s": 17.667610619000243
+    },
+    {
+      "index": "IVF-PQ",
+      "params": "m=16 (16 B codes), nprobe=16",
+      "bytes_per_vector": 106.73132653559057,
+      "recall@1": 0.4,
+      "recall@10": 0.49339999999999995,
+      "ms_per_query": 0.34406561400010105,
+      "build_s": 34.04801081100004
+    },
+    {
+      "index": "IVF-PQ",
+      "params": "m=16 (16 B codes), nprobe=16, refine x10",
+      "bytes_per_vector": 2154.7313265355906,
+      "recall@1": 0.96,
+      "recall@10": 0.9381000000000002,
+      "ms_per_query": 0.4501365540004372,
+      "build_s": 35.0877660619999
+    },
+    {
+      "index": "IVF-PQ",
+      "params": "m=64 (64 B codes), nprobe=16",
+      "bytes_per_vector": 154.73132653559057,
+      "recall@1": 0.686,
+      "recall@10": 0.7242000000000001,
+      "ms_per_query": 0.5023726809999971,
+      "build_s": 53.594299507000414
+    },
+    {
+      "index": "IVF-PQ",
+      "params": "m=64 (64 B codes), nprobe=16, refine x10",
+      "bytes_per_vector": 2202.7313265355906,
+      "recall@1": 0.987,
+      "recall@10": 0.9869,
+      "ms_per_query": 0.5952020129998346,
+      "build_s": 53.537191223000264
+    },
+    {
+      "index": "HNSW",
+      "params": "M=16, efC=100, ef=16",
+      "bytes_per_vector": 2115.408498804703,
+      "recall@1": 0.926,
+      "recall@10": 0.9206,
+      "ms_per_query": 0.24507859200002713,
+      "build_s": 26.120459642999776
+    },
+    {
+      "index": "HNSW",
+      "params": "M=16, efC=100, ef=32",
+      "bytes_per_vector": 2115.408498804703,
+      "recall@1": 0.963,
+      "recall@10": 0.9652999999999999,
+      "ms_per_query": 0.35869036199983384,
+      "build_s": 26.120459642999776
+    },
+    {
+      "index": "HNSW",
+      "params": "M=16, efC=100, ef=64",
+      "bytes_per_vector": 2115.408498804703,
+      "recall@1": 0.974,
+      "recall@10": 0.9799000000000001,
+      "ms_per_query": 0.5642504869997538,
+      "build_s": 26.120459642999776
+    },
+    {
+      "index": "HNSW",
+      "params": "M=16, efC=100, ef=128",
+      "bytes_per_vector": 2115.408498804703,
+      "recall@1": 0.989,
+      "recall@10": 0.9903000000000001,
+      "ms_per_query": 0.9855519729999287,
+      "build_s": 26.120459642999776
+    }
+  ]
+}
